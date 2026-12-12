@@ -24,7 +24,7 @@ Most of my best work runs commercial products, so the code lives in private repo
 
 **[dizko](https://dizko.ai)** — AI music collaboration, co-founder
 A place where artists create, collaborate and release music together, with a full recording Studio built in. It runs on iPhone, the web and desktop.
-[Website](https://dizko.ai) · [Web app](https://app.dizko.ai) · [Read more](https://github.com/Chretienb/dizko)
+[Website](https://dizko.ai) · [Web app](https://app.dizko.ai) · [App Store](https://apps.apple.com/us/app/dizko-music-maker-collab/id6828260557) · [Read more](https://github.com/Chretienb/dizko)
 
 **[DrawFi](https://drawfi.io)** — construction-lending fintech, engineer
 Software that helps lenders and borrowers manage construction draws, inspections and approvals, with a Rust backend built for correctness over speed.
