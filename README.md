@@ -20,6 +20,20 @@ I co-founded **dizko**, an AI music-collaboration platform shipping on iOS, web 
 
 <br>
 
+## 🚀 Products I've shipped
+
+### 🎵 [dizko](https://dizko.ai) — AI music collaboration · *co-founder*
+A platform where artists create, collaborate and release music together — an in-app Studio (stems, smart mix, DAW export), real-time collaboration, and native audio. **Shipping on iOS, web and desktop.**
+[Website](https://dizko.ai) · [Web app](https://app.dizko.ai) · App Store · [Case study →](https://github.com/Chretienb/dizko)
+`React Native / Expo` · `Next.js` · `Electron` · `Supabase` · `native audio engine`
+
+### 🏗️ [DrawFi](https://drawfi.io) — construction-lending fintech · *engineer*
+Software for construction lending — managing draws, risk and access control for lenders and borrowers.
+[Website](https://drawfi.io)
+`Next.js` · `TypeScript` · `Supabase` · `PostgreSQL`
+
+<br>
+
 ## 🔭 Featured
 
 <table>
