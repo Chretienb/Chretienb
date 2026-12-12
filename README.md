@@ -4,71 +4,30 @@
 
 # Chretien Banza
 
-**Full-stack engineer** · UI-obsessed · Co-founder of [dizko](https://dizko.ai) · [DrawFi](https://drawfi.io)
+Full-stack engineer · UI-obsessed · Co-founder of [dizko](https://dizko.ai)
 
-[Portfolio](https://chretienb.github.io/) · Utah, USA
-
-</div>
+[Portfolio](https://chretienb.github.io/) &nbsp;·&nbsp; [dizko](https://dizko.ai) &nbsp;·&nbsp; [DrawFi](https://drawfi.io) &nbsp;·&nbsp; Utah, USA
 
 <br>
 
-I'm a full-stack engineer who sweats the details — the spacing, the motion, the moment a tap feels instant. I co-founded **dizko**, an AI music-collaboration platform shipping on iOS, web and desktop, and I build **DrawFi**, a construction-lending fintech. I ship products end to end: data model, auth, API, and the interface people actually touch.
+I build products end to end — data model, auth, API, and the interface people actually touch.
+Currently building **dizko** (AI music collaboration) and **DrawFi** (construction-lending fintech).
 
 <br>
 
-### Selected work
+**Selected work**
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🧠 [Heart Disease Prediction](https://github.com/Chretienb/heart-disease-prediction)**
-A neural network written **from scratch in NumPy**, benchmarked against four classical models — with a web app that runs it in the browser.
-`Python` · `NumPy`
-
-</td>
-<td width="50%" valign="top">
-
-**🎮 [Portfolio + Lowveld Run](https://github.com/Chretienb/Chretienb.github.io)**
-My portfolio, plus **Lowveld Run** — a 3D endless-runner that plays in the browser.
-`JavaScript` · `Three.js`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🌦️ [Weather Analytics](https://github.com/Chretienb/australian-weather-analytics)**
-A secure Flask + Dash dashboard: login, CSV upload, interactive weather analytics.
-`Python` · `Flask` · `Dash`
-
-</td>
-<td width="50%" valign="top">
-
-**🎓 [Swipe](https://github.com/Chretienb/swipe)**
-Find and apply for scholarships with a swipe — right to apply, left to pass.
-`React Native`
-
-</td>
-</tr>
-</table>
+[Heart Disease Prediction](https://github.com/Chretienb/heart-disease-prediction) — neural net from scratch in NumPy, with an in-browser app
+[Portfolio + Lowveld Run](https://github.com/Chretienb/Chretienb.github.io) — my portfolio + a 3D browser game
+[Weather Analytics](https://github.com/Chretienb/australian-weather-analytics) — secure Flask + Dash data dashboard
+[Swipe](https://github.com/Chretienb/swipe) — scholarship finder, React Native
 
 <br>
 
-### Toolkit
-
-`TypeScript` · `React` · `Next.js` · `React Native / Expo` · `Python` · `Node` · `Django` · `Supabase` · `PostgreSQL` · `Docker`
+TypeScript · React · Next.js · React Native · Python · Node · Supabase · PostgreSQL
 
 <br>
 
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Chretienb&show_icons=true&hide_border=true&count_private=true&title_color=0071E3&icon_color=0071E3&hide_title=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chretienb&layout=compact&hide_border=true&langs_count=8&title_color=0071E3)
-
-<br>
-
-**Let's build something people love to use.**
-[chretienb.github.io](https://chretienb.github.io/)
+<img src="https://github-readme-stats.vercel.app/api?username=Chretienb&show_icons=true&hide_border=true&count_private=true&title_color=0071E3&icon_color=0071E3&hide_title=true&card_width=450" width="450">
 
 </div>
