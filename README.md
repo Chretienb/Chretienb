@@ -27,8 +27,12 @@ A place where artists create, collaborate and release music together, with a ful
 [Website](https://dizko.ai) · [Web app](https://app.dizko.ai) · [Read more](https://github.com/Chretienb/dizko)
 
 **[DrawFi](https://drawfi.io)** — construction-lending fintech, engineer
-Software that helps lenders and borrowers manage construction draws, risk, and who is allowed to see what.
-[Website](https://drawfi.io)
+Software that helps lenders and borrowers manage construction draws, inspections and approvals, with a Rust backend built for correctness over speed.
+[Website](https://drawfi.io) · [Read more](https://github.com/Chretienb/drawfi)
+
+**[O-Joven Observatory](https://github.com/Chretienb/o-joven)** — data pipeline, Utah Valley University · IGDH · Universidad La Salle
+A pipeline that turns official Peruvian survey data into youth-employment and education indicators, with proper survey-weighted statistics and a validation gate so no wrong number ever reaches the dashboard.
+[Read more](https://github.com/Chretienb/o-joven)
 
 **[Matthew Harder Custom Woodworks](https://github.com/Chretienb/mattwoodworks)** — website and business dashboard
 A site that brings in commission requests and a dashboard that turns them into quotes and tracks each one to won or lost, with an AI phone receptionist that books work on its own. Since launch it has helped the shop win around $35,000 in new work.
