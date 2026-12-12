@@ -1,0 +1,62 @@
+name: Metrics
+on:
+  # Rebuild every 12 hours, and allow manual runs from the Actions tab
+  schedule: [{ cron: "0 */12 * * *" }]
+  workflow_dispatch:
+  push: { branches: ["main"] }
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # ── Auth ──────────────────────────────────────────────
+          # Create a classic PAT (scopes: public_repo, read:user) and add it
+          # as a repo secret named METRICS_TOKEN (Settings → Secrets → Actions).
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Chretienb
+          filename: github-metrics.svg
+          committer_message: "Update GitHub metrics"
+
+          # ── Look ──────────────────────────────────────────────
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Denver
+
+          # ── Panels (matching the reference dashboard) ─────────
+          # 3D isometric contribution calendar
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+          # Most-used languages
+          plugin_languages: yes
+          plugin_languages_analysis_timeout: 15
+          plugin_languages_categories: markup, programming
+          plugin_languages_indepth: yes
+          plugin_languages_limit: 8
+
+          # Coding habits + commit-activity-by-time charts
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+
+          # "Mastered technologies and topics" (icons)
+          plugin_topics: yes
+          plugin_topics_mode: icons
+          plugin_topics_sort: stars
+          plugin_topics_limit: 0
+
+          # PageSpeed / Lighthouse scores for your site
+          plugin_lighthouse: yes
+          plugin_lighthouse_url: https://chretienb.github.io/
+
+          # Recent activity feed
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          plugin_activity_days: 14

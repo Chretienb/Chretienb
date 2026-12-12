@@ -77,7 +77,9 @@ Find and apply for scholarships with a swipe — right to apply, left to pass.
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Chretienb&show_icons=true&hide_border=true&count_private=true&title_color=0071E3&icon_color=0071E3&text_color=6E6E73&hide_title=true)
+### GitHub metrics
+
+<img src="https://raw.githubusercontent.com/Chretienb/Chretienb/main/github-metrics.svg" alt="GitHub metrics" width="100%">
 
 <br>
 
