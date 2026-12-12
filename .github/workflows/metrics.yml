@@ -1,6 +1,5 @@
 name: Metrics
 on:
-  # Rebuild every 12 hours, and allow manual runs from the Actions tab
   schedule: [{ cron: "0 */12 * * *" }]
   workflow_dispatch:
   push: { branches: ["main"] }
@@ -14,32 +13,31 @@ jobs:
     steps:
       - uses: lowlighter/metrics@latest
         with:
-          # ── Auth ──────────────────────────────────────────────
-          # Create a classic PAT (scopes: public_repo, read:user) and add it
-          # as a repo secret named METRICS_TOKEN (Settings → Secrets → Actions).
+          # Create a classic PAT (scopes: public_repo, read:user) and add it as
+          # a repo secret named METRICS_TOKEN (Settings → Secrets → Actions).
           token: ${{ secrets.METRICS_TOKEN }}
           user: Chretienb
           filename: github-metrics.svg
           committer_message: "Update GitHub metrics"
 
-          # ── Look ──────────────────────────────────────────────
+          # Dark dashboard like the reference
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: America/Denver
+          config_order: base.header, base.activity, base.community, base.repositories, isocalendar, languages, habits, topics, lighthouse, projects, base.metadata
 
-          # ── Panels (matching the reference dashboard) ─────────
-          # 3D isometric contribution calendar
+          # 3D isometric contribution calendar + streak
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # Most-used languages
+          # Most-used languages (colorful bar)
           plugin_languages: yes
           plugin_languages_analysis_timeout: 15
           plugin_languages_categories: markup, programming
-          plugin_languages_indepth: yes
+          plugin_languages_colors: github
           plugin_languages_limit: 8
 
-          # Coding habits + commit-activity-by-time charts
+          # Coding habits + "commit activity per time of day / per day" + language activity
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_habits_days: 14
@@ -52,11 +50,17 @@ jobs:
           plugin_topics_sort: stars
           plugin_topics_limit: 0
 
-          # PageSpeed / Lighthouse scores for your site
+          # PageSpeed Insights for your site
           plugin_lighthouse: yes
           plugin_lighthouse_url: https://chretienb.github.io/
 
-          # Recent activity feed
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 14
+          # Projects panel
+          plugin_projects: yes
+          plugin_projects_limit: 1
+
+          # ── Optional: "Suggested tracks" (needs a music token) ──
+          # Enable after adding the right secret. Apple Music / Last.fm / Spotify.
+          # plugin_music: yes
+          # plugin_music_provider: apple
+          # plugin_music_mode: playlist
+          # plugin_music_playlist: <your public Apple Music playlist URL>
