@@ -1,139 +1,79 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Innovation%20Through%20Code&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Building%20the%20Future%20of%20Fintech&descAlignY=55&descAlign=50"/>
+# Chretien Banza
 
-# ⚡ CHRETIEN BANZA ⚡
+**Full-stack software engineer** · building fintech & music-tech products
+Co-founder of [dizko](https://dizko.ai) · [DrawFi](https://drawfi.io) · Utah, USA
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=FF1970&center=true&vCenter=true&random=false&width=435&lines=DrawFi+Co-Founder;Sandbox+Elite+Member;Full+Stack+Innovator;Musical+Artist" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  
-[![Portfolio](https://custom-icon-badges.demolab.com/badge/-Portfolio-FF1970?style=for-the-badge&logo=rocket&logoColor=white)](https://chretienb.github.io/)
-[![DrawFi](https://custom-icon-badges.demolab.com/badge/-DrawFi-0A66C2?style=for-the-badge&logo=building&logoColor=white)](https://www.linkedin.com/company/drawfi/)
-[![Sandbox](https://custom-icon-badges.demolab.com/badge/-Sandbox-6366F1?style=for-the-badge&logo=galaxy&logoColor=white)](https://sandbox.ing/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-chretienb.github.io-111?style=flat-square&logo=google-chrome&logoColor=white)](https://chretienb.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/drawfi/)
+![Profile views](https://komarev.com/ghpvc/?username=Chretienb&style=flat-square&color=0A66C2&label=Profile+views)
 
 </div>
 
-<br>
+---
 
-## 🚀 FOUNDER JOURNEY
+### 👋 About
 
-<div align="center">
-<table border="0">
-<tr>
-<td width="50%" align="center">
+I'm a software engineer who likes shipping real products end to end — from database and auth to the UI people actually touch. I co-founded **dizko**, an AI-powered music-collaboration platform, and work on **DrawFi**, a construction-lending fintech. I care about clean UX, secure backends, and getting things in front of users fast.
 
-<img src="https://github-readme-tech-stack.vercel.app/api/cards?title=DrawFi+Co-Founder&align=center&titleAlign=center&lineCount=2&theme=github_dark&line1=🏗️%20Construction%20Lending,ML-Powered%20Platform,FF1970;&line2=🚀%20Innovation,Fintech%20Revolution,A855F7"/>
+- 🔭 Currently building **dizko** (iOS/Expo + web + native audio) and **DrawFi**
+- 🧠 Interested in applied ML, fintech infrastructure, and security/access-control
+- 🎓 Studying at Utah Valley University
+- 💬 Ask me about full-stack apps, Supabase/Postgres, React/Next, or React Native
 
-```typescript
-mission: {
-   focus: "Construction Lending",
-   impact: "Revolutionizing Finance",
-   tools: ["ML Analytics", "Draw Automation"]
-}
-```
-</td>
-<td width="50%" align="center">
+---
 
-<img src="https://github-readme-tech-stack.vercel.app/api/cards?title=Sandbox+Elite&align=center&titleAlign=center&lineCount=2&theme=github_dark&line1=⚔️%20Startup%20School,Elite%20Member,6366F1;&line2=🌟%20Innovation,Strategy%20Master,22D3EE"/>
+### 🛠️ Tech I work with
 
-```typescript
-achievements: {
-   role: "Elite Member",
-   wins: ["Hackathon Champion", "Pitch Master"],
-   focus: "Startup Innovation"
-}
-```
-</td>
-</tr>
-</table>
-</div>
+**Languages**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-## 🎮 VENTURES & QUESTS
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<div align="center">
-<table border="0">
-<tr>
-<td width="50%" align="center">
-<div>
-<img src="https://img.shields.io/badge/Status-Live-00C853?style=for-the-badge&logo=firebase&logoColor=white"/>
-<h3>🏰 DrawFi Kingdom</h3>
+**Backend & data**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-\`\`\`
-ROLE: Tech Lead & Co-Founder
-MISSION: Transform Construction Lending
-POWERS: ML Analytics, Risk Assessment
-STATUS: [▰▰▰▰▰▰▰▰░░] 80%
-\`\`\`
-</div>
-</td>
-<td width="50%" align="center">
-<div>
-<img src="https://img.shields.io/badge/Status-Elite-6366F1?style=for-the-badge&logo=superuser&logoColor=white"/>
-<h3>⚔️ Sandbox Arena</h3>
+---
 
-\`\`\`
-ROLE: Innovation Warrior
-MISSION: Startup Mastery
-POWERS: Strategy, Leadership
-STATUS: [▰▰▰▰▰▰▰░░░] 70%
-\`\`\`
-</div>
-</td>
-</tr>
-</table>
-</div>
+### 📌 Featured projects
 
-## 💫 POWER GRID
+| Project | What it is | Stack |
+|---|---|---|
+| **[Heart Disease Prediction](https://github.com/Chretienb/heart-disease-prediction)** | Neural net **from scratch in NumPy** (UCI Cleveland), benchmarked vs. 4 classical models, with an in-browser web app | Python · NumPy |
+| **[Portfolio + Lowveld Run](https://github.com/Chretienb/Chretienb.github.io)** | My portfolio site plus **Lowveld Run**, a 3D browser game | JavaScript · Three.js |
+| **[Australian Weather Analytics](https://github.com/Chretienb/australian-weather-analytics)** | Secure Flask + Dash dashboard: login, CSV upload, interactive weather analytics | Python · Flask · Dash |
+| **[Swipe](https://github.com/Chretienb/swipe)** | Mobile app to find & apply for scholarships with a swipe | React Native |
+| **[Investment Prediction Dashboard](https://github.com/Chretienb/investment-prediction-dashboard)** | Interactive dashboard for investment predictions & industry analysis | Python |
+
+---
+
+### 📊 GitHub stats
 
 <div align="center">
 
-```js
-const techPowers = {
-    languages: {
-        primary: ['Python', 'Dart', 'JavaScript'],
-        learning: ['Rust', 'Go']
-    },
-    frameworks: {
-        frontend: ['Flutter ⚡', 'React ⚛️'],
-        backend: ['Django 🎯', 'Node.js 🚀'],
-        database: ['PostgreSQL 🐘', 'Firebase 🔥']
-    },
-    specialMoves: {
-        founder: 'DrawFi Innovation',
-        sandbox: 'Startup Strategy',
-        technical: 'Full Stack Mastery',
-        creative: 'Musical Artistry'
-    }
-};
-```
+![Chretien's GitHub stats](https://github-readme-stats.vercel.app/api?username=Chretienb&show_icons=true&hide_border=true&theme=default&count_private=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chretienb&layout=compact&hide_border=true&theme=default&langs_count=8)
 
 </div>
 
-## ⚡ TECH ARSENAL
+---
 
 <div align="center">
 
-| Core | Framework | Infrastructure |
-|:---:|:---:|:---:|
-| ![Python](https://img.shields.io/badge/Python-FFDD54?style=for-the-badge&logo=python&logoColor=black) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) |
-| ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) | ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
+*Open to new-grad software engineering roles — let's build something.*
 
-</div>
-
-## 🎵 MUSICAL REALM
-
-<div align="center">
-
-[![Spotify](https://spotify-github-profile.vercel.app/api/view?uid=chretienbanza&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&bar_color=FF1970)](https://github.com/kittinan/spotify-github-profile)
-
-*⚔️ Multi-Instrument Bard • 🎮 Sound Weaver • ⚡ Rhythm Master*
-
-</div>
-
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Innovation%20Never%20Stops&fontSize=24&fontAlignY=80&animation=fadeIn"/>
 </div>
