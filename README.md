@@ -17,9 +17,9 @@ Currently building **dizko** (AI music collaboration) and **DrawFi** (constructi
 
 **Selected work**
 
-[Heart Disease Prediction](https://github.com/Chretienb/heart-disease-prediction) — neural net from scratch in NumPy, with an in-browser app
-[Portfolio + Lowveld Run](https://github.com/Chretienb/Chretienb.github.io) — my portfolio + a 3D browser game
-[Weather Analytics](https://github.com/Chretienb/australian-weather-analytics) — secure Flask + Dash data dashboard
+[Heart Disease Prediction](https://github.com/Chretienb/heart-disease-prediction) — neural net from scratch in NumPy, with an in-browser app <br>
+[Portfolio + Lowveld Run](https://github.com/Chretienb/Chretienb.github.io) — my portfolio + a 3D browser game <br>
+[Weather Analytics](https://github.com/Chretienb/australian-weather-analytics) — secure Flask + Dash data dashboard <br>
 [Swipe](https://github.com/Chretienb/swipe) — scholarship finder, React Native
 
 <br>
