@@ -1,79 +1,87 @@
 <div align="center">
 
-# Chretien Banza
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chretienb/Chretienb/main/assets/hero-dark.svg">
+  <img alt="Chretien Banza — I design and build software people love to use." src="https://raw.githubusercontent.com/Chretienb/Chretienb/main/assets/hero-light.svg" width="100%">
+</picture>
 
-**Full-stack software engineer** · building fintech & music-tech products
-Co-founder of [dizko](https://dizko.ai) · [DrawFi](https://drawfi.io) · Utah, USA
+<br><br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-chretienb.github.io-111?style=flat-square&logo=google-chrome&logoColor=white)](https://chretienb.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/drawfi/)
-![Profile views](https://komarev.com/ghpvc/?username=Chretienb&style=flat-square&color=0A66C2&label=Profile+views)
-
-</div>
-
----
-
-### 👋 About
-
-I'm a software engineer who likes shipping real products end to end — from database and auth to the UI people actually touch. I co-founded **dizko**, an AI-powered music-collaboration platform, and work on **DrawFi**, a construction-lending fintech. I care about clean UX, secure backends, and getting things in front of users fast.
-
-- 🔭 Currently building **dizko** (iOS/Expo + web + native audio) and **DrawFi**
-- 🧠 Interested in applied ML, fintech infrastructure, and security/access-control
-- 🎓 Studying at Utah Valley University
-- 💬 Ask me about full-stack apps, Supabase/Postgres, React/Next, or React Native
-
----
-
-### 🛠️ Tech I work with
-
-**Languages**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & data**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-### 📌 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Heart Disease Prediction](https://github.com/Chretienb/heart-disease-prediction)** | Neural net **from scratch in NumPy** (UCI Cleveland), benchmarked vs. 4 classical models, with an in-browser web app | Python · NumPy |
-| **[Portfolio + Lowveld Run](https://github.com/Chretienb/Chretienb.github.io)** | My portfolio site plus **Lowveld Run**, a 3D browser game | JavaScript · Three.js |
-| **[Australian Weather Analytics](https://github.com/Chretienb/australian-weather-analytics)** | Secure Flask + Dash dashboard: login, CSV upload, interactive weather analytics | Python · Flask · Dash |
-| **[Swipe](https://github.com/Chretienb/swipe)** | Mobile app to find & apply for scholarships with a swipe | React Native |
-| **[Investment Prediction Dashboard](https://github.com/Chretienb/investment-prediction-dashboard)** | Interactive dashboard for investment predictions & industry analysis | Python |
-
----
-
-### 📊 GitHub stats
-
-<div align="center">
-
-![Chretien's GitHub stats](https://github-readme-stats.vercel.app/api?username=Chretienb&show_icons=true&hide_border=true&theme=default&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chretienb&layout=compact&hide_border=true&theme=default&langs_count=8)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0071E3?style=flat-square&logoColor=white)](https://chretienb.github.io/) &nbsp;
+[![dizko](https://img.shields.io/badge/dizko-1D1D1F?style=flat-square)](https://dizko.ai) &nbsp;
+[![DrawFi](https://img.shields.io/badge/DrawFi-1D1D1F?style=flat-square)](https://drawfi.io) &nbsp;
+![Views](https://komarev.com/ghpvc/?username=Chretienb&style=flat-square&color=0071E3&label=views)
 
 </div>
 
----
+<br>
+
+I'm a full-stack engineer who sweats the details — the spacing, the motion, the moment a tap feels instant. I co-founded **dizko**, an AI music-collaboration platform shipping on iOS, web and desktop, and I build **DrawFi**, a construction-lending fintech. I ship products end to end: data model, auth, API, and the interface people actually touch.
+
+> **What I care about:** interfaces that feel effortless, backends that stay quiet under load, and shipping fast enough to learn from real users.
+
+<br>
+
+### Currently
+
+- 🎧 Building **dizko** — native audio engine, real-time collaboration, App Store releases
+- 🏗️ Engineering **DrawFi** — secure lending workflows & access control
+- 🎓 Studying at Utah Valley University · **open to new-grad SWE roles**
+
+<br>
+
+### Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 [Heart Disease Prediction](https://github.com/Chretienb/heart-disease-prediction)**
+A neural network written **from scratch in NumPy**, benchmarked against four classical models — with a web app that runs it right in the browser.
+`Python` · `NumPy`
+
+</td>
+<td width="50%" valign="top">
+
+**🎮 [Portfolio + Lowveld Run](https://github.com/Chretienb/Chretienb.github.io)**
+My portfolio, plus **Lowveld Run** — a 3D endless-runner that plays in the browser.
+`JavaScript` · `Three.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🌦️ [Weather Analytics](https://github.com/Chretienb/australian-weather-analytics)**
+A secure Flask + Dash dashboard: login, CSV upload, interactive temperature, rainfall & extreme-weather views.
+`Python` · `Flask` · `Dash`
+
+</td>
+<td width="50%" valign="top">
+
+**🎓 [Swipe](https://github.com/Chretienb/swipe)**
+Find and apply for scholarships with a swipe — right to apply, left to pass.
+`React Native`
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### Toolkit
+
+`TypeScript` · `React` · `Next.js` · `React Native / Expo` · `Python` · `Node` · `Django` · `Supabase` · `PostgreSQL` · `Docker`
+
+<br>
 
 <div align="center">
 
-*Open to new-grad software engineering roles — let's build something.*
+![Stats](https://github-readme-stats.vercel.app/api?username=Chretienb&show_icons=true&hide_border=true&count_private=true&title_color=0071E3&icon_color=0071E3&text_color=6E6E73&hide_title=true)
+
+<br>
+
+**Let's build something people love to use.**
+[chretienb.github.io](https://chretienb.github.io/)
 
 </div>
